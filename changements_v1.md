@@ -29,3 +29,11 @@ Cette notion est nouvelle. Elle permet à un club de gérer différents sites su
 * Différentiation des types de site : site côtier, salle de sport.
 * Déclaration de la fermeture d’un site (sur une plage temporelle) : rend impossible l’inscription sur cette période, pour tous les supports basés sur le site.
 * Définition du régime d’ouverture de chaque site : heure ouverture, fermeture, éventuel décalage Heure d’hiver, activité uniquement diurne ou pas. (Ce sera faisable par les administrateurices Resabel plus tard). 
+
+# Gestion des permanences
+
+Pour l'instant que très partiellement implémenté. Ce sera très similaire à la v1 (avec le gros bug en moins).
+* affichage de la liste des permanences pour les semaines à venir (idem v1)
+* affichage de la personne de permanence sur la page d'accueil et sur les pages qui affichent les séances d'activité (idem v1)
+* Modification de l'équipe de permanents : pas encore implémenté
+* Programmation des permanences : pas encore implémenté
