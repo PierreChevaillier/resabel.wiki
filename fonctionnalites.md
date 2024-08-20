@@ -4,10 +4,21 @@ Resabel et un logiciel qui permet aux membres d'un club de s'inscrire à une act
 
 # Principes généraux
 
+## Ergonomie
 L'objectif recherché est de rendre simple la réalisation des opérations qui constituent le coeur de l'application. Pour cela bon nombre de fonctionnalités sont contextuelles : selon que l’on est chef.fe de bord ou pas, administrateurice Resabel ou pas, on n’a pas accès aux mêmes fonctionnalités ; ceci permet de se concentrer sur l'essentiel pour la grande majorité des utilisateurices. 
 
 Le deuxième principe est de présenter les informations d'une manière cohérente quelque soit la plateforme que l'on utilise. Cependant, 
 l'ergonomie est pensée en premier pour les plateformes mobiles (smartphone, tablette) : en règle générale, on agit sur le texte qui présente une information (p. ex. les menus ou les participations aux activités). 
+
+## Compte et mot de passe
+
+Chaque membre du club dispose d'un compte. La première raison est de ne pas permettre à une personne étrangère au club d'accéder aux informations de la base de données de Resabel. La seconde est de se protéger individuellement des _boulettes_ en restreignant les données que l'on peut modifier. 
+
+Comme en v1, il est aussi possible de se connecter sur une session '_club_'. Elle est destinée à être utilisée sur l'ordinateur en libre service dans les locaux du club. Il serait lent et fastidieux, et ce serait source d'erreur, si chacun devait s'y connecter sous son compte.
+
+## Données collectées
+
+Seules les données strictement nécessaires à l'inscription à une activité, et à la vue d'ensemble des inscriptions enregistrées, sont stockées dans la base de données. Sont également stockées les données permettant de contacter une personne (téléphone et mail) et de savoir si elle habite loin ou pas (commune de résidence). 
 
 # Ce qui change par rapport à la v1
 
