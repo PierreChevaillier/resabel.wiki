@@ -4,19 +4,19 @@ Resabel et un logiciel qui permet aux membres d'un club de s'inscrire à une act
 
 ## Inscription individuelle
 
-En tant que membre du club, je veux m'inscrire à une séance d'activité, sortie en mer ou séance sur ergo. Pour cela...
+En tant que membre du club, **je veux m'inscrire à une séance d'activité**, sortie en mer ou séance sur ergo. Pour cela...
 1. Je me **connecte** avec mon identifiant personnel et j'arrive ainsi sur ma page d'accueil.
-2. L'item Insertion > Inscription individuelle du menu principal me permet de **saisir les critères de recherche** d'un créneau disponible sur lequel je pourrai m'inscrire. 
+2. L'item `Insertion > Inscription individuelle` du menu principal me permet de **saisir les critères de recherche** d'un créneau disponible sur lequel je pourrai m'inscrire. 
 3. Pour m'inscrire, **je clique sur le symbole** qui s'affiche sur les places disponibles pour la séance de mon choix.
 
 ## Inscription d'un équipage
 
-En tant que membre du club, je veux inscrire simultanément plusieurs personnes typiquement tout un équipage, mais pas forcément) à une séance d'activité (sortie en mer ou séance sur ergo. Pour cela...
-1. Je me **connecte** avec mon identifiant personnel et j'arrive ainsi sur ma page d'accueil. Je peux aussi le faire avec une connexion 'Club' depuis l'ordinateur en libre service.
-2. L'item Insertion > Inscription équipage du menu principal me permet de **saisir les critères de recherche** d'un créneau disponible sur lequel je pourrai inscrire un ou plusieurs personnes à une séance.
+En tant que membre du club, **je veux inscrire simultanément plusieurs personnes** typiquement tout un équipage, mais pas forcément) à une séance d'activité (sortie en mer ou séance sur ergo. Pour cela...
+1. Je me **connecte** avec mon identifiant personnel et j'arrive ainsi sur ma page d'accueil. Je peux aussi le faire avec une connexion `Club` depuis l'ordinateur en libre service.
+2. L'item `Insertion > Inscription équipage` du menu principal me permet de **saisir les critères de recherche** d'un créneau disponible sur lequel je pourrai inscrire un ou plusieurs personnes à une séance.
 3. Pour saisir l'équipage **je clique sur le bouton** qui s'affiche en haut de la séance de mon choix.
-Ce bouton a pour nom, le code du support et le début de la séance, par exemple `830 à 10:00`. J'accède ainsi à la fonction Inscrire équipage.
-4. J'arrive alors sur un formulaire qui permet de saisir le nom de la cheffe de bord (si besoin) et des équipières (si besoin). 
+Ce bouton a pour nom le code du support et le début de la séance, par exemple `830 à 10:00`. J'accède ainsi à la fonction `Inscrire équipage`.
+4. J'arrive alors sur un **formulaire de saisie**. Si besoin, je sélectionne une cheffe de bord (si besoin) et des équipières (si besoin). La composition de l'équipage s'affiche en haut du formulaire.Je n'oublie pas de valider ma saisie, ce qui me ramène au tableau des sorties. 
 
 # Principes généraux
 
