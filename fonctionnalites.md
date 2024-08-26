@@ -7,11 +7,11 @@ Resabel et un logiciel qui permet aux membres d'un club de s'inscrire à une act
 En tant que membre du club, **je veux m'inscrire à une séance d'activité**, sortie en mer ou séance sur ergo. Pour cela...
 1. Je me **connecte** avec mon identifiant personnel et j'arrive ainsi sur ma page d'accueil.
 2. L'item `Insertion > Inscription individuelle` du menu principal me permet de **saisir les critères de recherche** d'un créneau disponible sur lequel je pourrai m'inscrire. 
-3. Pour m'inscrire, **je clique sur le symbole** qui s'affiche sur les places disponibles pour la séance de mon choix.
+3. Pour m'inscrire à la séance de mon choix, **je clique sur le symbole** qui s'affiche sur les places disponibles correspondant à cette séance.
 
 ## Inscription d'un équipage
 
-En tant que membre du club, **je veux inscrire simultanément plusieurs personnes** typiquement tout un équipage, mais pas forcément) à une séance d'activité (sortie en mer ou séance sur ergo. Pour cela...
+En tant que membre du club, **je veux inscrire simultanément plusieurs personnes** (typiquement tout un équipage, mais pas forcément) à une séance d'activité, sortie en mer ou séance sur ergo. Pour cela...
 1. Je me **connecte** avec mon identifiant personnel et j'arrive ainsi sur ma page d'accueil. Je peux aussi le faire avec une connexion `Club` depuis l'ordinateur en libre service.
 2. L'item `Insertion > Inscription équipage` du menu principal me permet de **saisir les critères de recherche** d'un créneau disponible sur lequel je pourrai inscrire un ou plusieurs personnes à une séance.
 3. Pour saisir l'équipage **je clique sur le bouton** qui s'affiche en haut de la séance de mon choix.
