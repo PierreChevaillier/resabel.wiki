@@ -2,6 +2,13 @@
 
 Resabel et un logiciel qui permet aux membres d'un club de s'inscrire à une activité pour un créneau horaire ouvert et en utilisant un support d'activité disponible.
 
+## Inscription individuelle
+
+En tant que membre du club, je veux m'inscrire à une séance d'activité, sortie en mer ou séance sur ergo. Pour cela...
+1. Je me **connecte** avec mon identifiant personnel et j'arrive ainsi sur ma page d'accueil.
+2. L'item Insertion > Inscription individuelle du menu principal me permet de **saisir les critères de recherche** d'un créneau disponible sur lequel je pourrai m'inscrire. 
+3. Pour m'inscrire, **je clique sur le symbole** qui s'affiche sur les places disponibles pour la séance de mon choix.
+
 # Principes généraux
 
 ## Ergonomie
