@@ -25,14 +25,14 @@ Très similaire à la v1.
 * Passage chef.fe de bord (reversible)
 
 # Gestion des sites d’activité
-Cette notion est nouvelle. Elle permet à un club de gérer différents sites sur lesquels ont lieu leurs activités, sites qui peuvent avoir des règles de fonctionnement différents.
+Cette notion est nouvelle. Elle permet à un club de gérer différents sites sur lesquels ont lieu ses activités, sites qui peuvent avoir des règles différentes de fonctionnement.
 * Différentiation des types de site : site côtier, salle de sport.
 * Déclaration de la fermeture d’un site (sur une plage temporelle) : rend impossible l’inscription sur cette période, pour tous les supports basés sur le site.
-* Définition du régime d’ouverture de chaque site : heure ouverture, fermeture, éventuel décalage Heure d’hiver, activité uniquement diurne ou pas. (Ce sera faisable par les administrateurices Resabel plus tard). 
+* Définition du régime d’ouverture de chaque site : heure ouverture, fermeture, éventuel décalage heure d’hiver, activité uniquement diurne ou pas. (Ce sera faisable par les administrateurices Resabel plus tard). 
 
 # Gestion des permanences
 
-Pour l'instant que très partiellement implémenté. Ce sera très similaire à la v1 (avec le gros bug en moins).
+Pour l'instant que très partiellement implémentée. Ce sera très similaire à la v1 (avec le gros bug en moins).
 * affichage de la liste des permanences pour les semaines à venir (idem v1)
 * affichage de la personne de permanence sur la page d'accueil et sur les pages qui affichent les séances d'activité (idem v1)
 * Modification de l'équipe de permanents : pas encore implémenté
