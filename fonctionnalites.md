@@ -16,7 +16,7 @@ En tant que membre du club, **je veux inscrire simultanément plusieurs personne
 2. L'item `Insertion > Inscription équipage` du menu principal me permet de **saisir les critères de recherche** d'un créneau disponible sur lequel je pourrai inscrire une ou plusieurs personnes à une séance.
 3. Pour saisir l'équipage **je clique sur le bouton** qui s'affiche en haut de la séance de mon choix.
 Ce bouton a pour nom le code du support et le début de la séance, par exemple `830 à 10:00`. J'accède ainsi à la fonction `Inscrire équipage`.
-4. J'arrive alors sur un **formulaire de saisie**. Si besoin, je sélectionne une cheffe de bord (si besoin) et des équipières (si besoin). La composition de l'équipage s'affiche en haut du formulaire. Je n'oublie pas de valider ma saisie, ce qui me ramène au tableau des sorties. 
+4. J'arrive alors sur un **formulaire de saisie**. Je sélectionne une cheffe de bord (si besoin) et des équipières (si besoin). La composition de l'équipage s'affiche en haut du formulaire. Je n'oublie pas de valider ma saisie, ce qui me ramène au tableau des sorties. 
 
 # Principes généraux
 
@@ -34,7 +34,7 @@ Comme en v1, il est aussi possible de se connecter sur une session '_club_'. Ell
 
 ## Données collectées
 
-Seules les données strictement nécessaires à l'inscription à une activité, et à la vue d'ensemble des inscriptions enregistrées, sont stockées dans la base de données. Sont également stockées les données permettant de contacter une personne (téléphone et mail) et de savoir si elle habite loin ou pas (commune de résidence). 
+Seules les données strictement nécessaires à l'inscription à une activité et à la vue d'ensemble des inscriptions enregistrées sont stockées dans la base de données. Sont également stockées les données permettant de contacter une personne (téléphone et mail) et de savoir si elle habite loin ou pas (commune de résidence) ainsi que des informations liées à la licence (date de naissance et numéro de licence). 
 
 Les données enregistrées ne doivent être exclusivement utilisées que pour gérer les inscriptions aux activités. Elles ne doivent pas être diffusées à des personnes étrangères au club ou utilisées à d'autres fins.
 
