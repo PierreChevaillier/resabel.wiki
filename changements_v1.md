@@ -1,6 +1,6 @@
-**Remarque** : la v2 a été programmée _from scratch_, donc rien n'est exactement pareil que dans la v1. Certaines fonctions se présentent quand même de façon très similaire. 
+**Remarque** : la v2 a été programmée _from scratch_, donc rien n'est exactement pareil à la v1. Certaines fonctions se présentent quand même de façon très similaire. 
 
-# Inscriptions pour une séance d’activité
+# Inscription pour une séance d’activité
 
 Gestion séparée des sorties en mer et des séances sur ergo  (nouveau).
 * Inscription individuelle à une séance d’activité, après sélection d’une date, d’un site (en mer ou ergo), une plage horaire et un type de support et/ou un support. Très similaire à la v1.
